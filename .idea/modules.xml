@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../test2/diary/diary.iml" filepath="$PROJECT_DIR$/../test2/diary/diary.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../test2/doudizhu/doudizhu.iml" filepath="$PROJECT_DIR$/../test2/doudizhu/doudizhu.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../test2/doudizhu/doudizhu1/doudizhu1.iml" filepath="$PROJECT_DIR$/../test2/doudizhu/doudizhu1/doudizhu1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../test2/doudizhu/doudizhu2/doudizhu2.iml" filepath="$PROJECT_DIR$/../test2/doudizhu/doudizhu2/doudizhu2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../test2/doudizhu/doudizhu3/doudizhu3.iml" filepath="$PROJECT_DIR$/../test2/doudizhu/doudizhu3/doudizhu3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../test2/farmerandlodr/farmerandlodr.iml" filepath="$PROJECT_DIR$/../test2/farmerandlodr/farmerandlodr.iml" />
+      <module fileurl="file://$PROJECT_DIR$/javastudy.iml" filepath="$PROJECT_DIR$/javastudy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../test2/newPuzzlegame/newPuzzlegame.iml" filepath="$PROJECT_DIR$/../test2/newPuzzlegame/newPuzzlegame.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../test2/puzzlegame/puzzlegame.iml" filepath="$PROJECT_DIR$/../test2/puzzlegame/puzzlegame.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../test2/sockethomework/sockethomework.iml" filepath="$PROJECT_DIR$/../test2/sockethomework/sockethomework.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../test2/untitled/untitled.iml" filepath="$PROJECT_DIR$/../test2/untitled/untitled.iml" />
+    </modules>
+  </component>
+</project>
